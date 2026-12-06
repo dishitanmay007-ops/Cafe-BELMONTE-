@@ -1,0 +1,6 @@
+{
+  "name": "Cafe Belmonte",
+  "description": "Cafe Belmonte — Restaurant & Café in Block K, Kalkaji, New Delhi. Where every bite tells a story.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
